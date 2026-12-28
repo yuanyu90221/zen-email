@@ -140,7 +140,7 @@
     "stylelint-order": "^8.1.2",
     "stylelint-scss": "^7.3.0",
     "uglify-js": "^3.4.3",
-    "vnu-jar": "^18.3.0",
+    "vnu-jar": "^26.12.22",
     "workbox-build": "^7.4.1"
   },
   "engines": {
